@@ -3,6 +3,9 @@ title: Aspose.Note عائلة المنتج
 additionalTitle: مراجع Aspose API
 description: يقدم Aspose.Note واجهات برمجة التطبيقات في .NET و Java للتفاعل مع Microsoft Office OneNote برمجيًا دون تثبيت البرنامج على الخادم. تتيح واجهات برمجة التطبيقات Aspose.Note للمطورين قراءة محتوى تنسيق ملف Microsoft OneNote وتحويله وإنشائه وتحريره ومعالجته.
 type: docs
+layout: family
+family: note
+family_translated: [net, java]
 weight: 10
 url: /ar/
 ---
