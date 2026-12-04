@@ -3,6 +3,9 @@ title: Aspose.Note Keluarga Produk
 additionalTitle: Aspose Referensi API
 description: Aspose.Note menawarkan API di .NET dan Java untuk berinteraksi dengan Microsoft Office OneNote secara terprogram tanpa menginstal perangkat lunak di server. API Aspose.Note memungkinkan pengembang membaca, mengonversi, membuat, mengedit, dan memanipulasi konten format file Microsoft OneNote.
 type: docs
+layout: family
+family: note
+family_translated: [net, java]
 weight: 10
 url: /id/
 ---

@@ -3,6 +3,9 @@ title: Aspose.Note उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 description: Aspose.Note सर्वर पर सॉफ़्टवेयर स्थापित किए बिना Microsoft Office OneNote के साथ प्रोग्रामेटिक रूप से सहभागिता करने के लिए .NET और Java में API प्रदान करता है। Aspose.Note API डेवलपर्स को Microsoft OneNote फ़ाइल स्वरूप की सामग्री को पढ़ने, रूपांतरित करने, बनाने, संपादित करने और हेरफेर करने देता है।
 type: docs
+layout: family
+family: note
+family_translated: [net, java]
 weight: 10
 url: /hi/
 ---
